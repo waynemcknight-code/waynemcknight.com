@@ -1,6 +1,7 @@
 ---
 title: "Projects"
-date: 2026-06-07
+date: 2026-12-16
+lastmod: 2026-12-16
 draft: false
 ---
 
