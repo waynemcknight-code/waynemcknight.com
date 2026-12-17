@@ -4,11 +4,10 @@ title = 'WM'
 theme = 'congo'
 defaultContentLanguage = 'en'
 enableRobotsTXT = true
-paginate = 10
+
+disableKinds = ['taxonomy', 'term', 'rss']
 
 [taxonomies]
-  category = 'categories'
-  tag = 'tags'
 
 [markup]
   [markup.goldmark]

@@ -14,8 +14,7 @@ autoSwitchAppearance = true
 
 homepage.layout = "profile"
 homepage.homepageImage = ""
-homepage.showRecent = true
-homepage.recentLimit = 5
+homepage.showRecent = false
 
 article.showDate = true
 article.showAuthor = false
