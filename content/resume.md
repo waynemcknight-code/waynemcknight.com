@@ -7,7 +7,7 @@ draft: false
 # Wayne McKnight
 **Senior Systems & Infrastructure Engineer  //  U.S. Navy Veteran**
 
-Columbus, TX  ·  979.661.9362  ·  wayne.mcknight@gmail.com  ·  github.com/waynemcknight-code
+Brenham, TX  ·  979.661.9362  ·  wayne.mcknight@gmail.com  ·  github.com/waynemcknight-code
 
 ---
 

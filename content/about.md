@@ -4,7 +4,7 @@ date: 2026-05-20
 draft: false
 ---
 
-I'm Wayne McKnight — senior systems and infrastructure engineer, U.S. Navy veteran, and IT professional based in Columbus, Texas.
+I'm Wayne McKnight — senior systems and infrastructure engineer, U.S. Navy veteran, and IT professional based in Brenham, Texas.
 
 I've spent 30+ years working in IT across K–12 education, county government, healthcare, and law enforcement. I currently architect and operate the core infrastructure for Brenham ISD, and previously served as IT Department Head for Colorado County, Texas — where I built and managed the technology infrastructure for the county government, the 911 Data Center, and the Colorado County Sheriff's Office.
 

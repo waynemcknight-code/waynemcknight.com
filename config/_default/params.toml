@@ -3,7 +3,7 @@ colorScheme = "ocean"
 [author]
   name = "Wayne McKnight"
   headline = "Senior Systems & Infrastructure Engineer  ·  U.S. Navy Veteran"
-  bio = "30+ years in IT across K–12 education, county government, healthcare, and law enforcement. Network Administrator at Brenham ISD. Columbus, TX."
+  bio = "30+ years in IT across K–12 education, county government, healthcare, and law enforcement. Network Administrator at Brenham ISD. Brenham, TX."
   email = "wayne.mcknight@gmail.com"
   links = [
     { github = "https://github.com/waynemcknight-code" },
