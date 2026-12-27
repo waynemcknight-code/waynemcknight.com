@@ -33,3 +33,33 @@ The plastic cover on my Barricade 9500 lb winch's control box cracked, and a rep
 Free for personal use. Not affiliated with or endorsed by Barricade or ExtremeTerrain.
 
 **Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
+
+---
+
+### JK Wrangler Automatic Shifter Knob (2011-2018)
+
+![Render of the shifter knob with its tapered collar](/printables/jk-knob-render.png)
+
+The stock knob on the JK automatic shifter holds on with a plastic 4-finger collet that cracks with age, and then the knob pulls right off. This one is designed from measurements of my 2013's shifter rod and the original knob.
+
+- One-piece body with a built-in 4-finger collet and a rounded snap lip that seats in the rod's groove
+- Double-D socket at the top (5.0 mm across the flats, 8.4 mm across the rounds), so the knob can't spin
+- Separate beauty collar that hides the collet and tapers down onto the shaft
+- 40 x 3 mm recess on top for a glue-in medallion; a plain blank is included
+- Optional M4 self-tapping set screw hole as a backup
+
+![BOOMER medallion](/printables/jk-knob-boomer-medallion.png)
+
+I put my Jeep's name, "BOOMER," on mine, traced from the lettering on its hood. That file is included as an example; use the blank for your own.
+
+**Print in PETG:** 0.2 mm layers, 4 walls, 50% infill, brim, no supports. Body prints stem-down, collar narrow-end-down. About 65 g and 7 h 15 min for the body and collar.
+
+**Install:** pull the old knob straight up. Test-fit the new one first (it should snap into the groove and not spin), then glue the collar onto the lower cone with CA or epoxy, keeping glue off the fingers. Glue the medallion in last, lined up how you like.
+
+**Status:** v1, first print being fit-tested on my Jeep. I'll post an update here if anything changes.
+
+**[Download the files (ZIP, 0.2 MB)](/printables/jk-shifter-knob-v1.zip)**: knob body, collar, blank medallion, and the BOOMER example.
+
+Free for personal use. Not affiliated with or endorsed by Jeep or Stellantis.
+
+**Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
