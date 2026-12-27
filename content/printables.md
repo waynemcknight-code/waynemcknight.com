@@ -1,0 +1,35 @@
+---
+title: "3D Printables"
+date: 2026-12-27
+lastmod: 2026-12-27
+draft: false
+---
+
+Free 3D-printable parts I've designed for my own gear. Download, print, and use them. If one saves you a trip to the parts store, a tip is appreciated but never required.
+
+**Tip jar:** [Cash App $txpcgod](https://cash.app/$txpcgod)
+
+---
+
+### Winch Control Box Cover: Barricade 9500 lb Winch
+
+![Printed winch control box cover installed on the Barricade 9500 lb winch](/printables/winch-cover-installed.jpg)
+
+The plastic cover on my Barricade 9500 lb winch's control box cracked, and a replacement wasn't sold on its own, so I designed one. It's styled like the original (tapered sides, rounded top, framed panel, ribbed ends) with thicker 3.2 mm walls.
+
+- Bolts on with the original end screws; slotted holes line up even if your box is a little off
+- Two versions: remote socket hole cut, or a blank top to drill yourself
+- Fit-test piece (about 1 h 45 min) to check the screw pattern before the full print
+- Optional socket flange plates in 3 hole sizes, for when the remote socket's flange cracked too
+- No supports; prints upside down, already oriented
+- STEP files for editing, plus a PDF print and install guide
+
+**Print in PETG or ASA, not PLA**: it sits in the sun next to the engine bay. 0.2 mm layers, 8 walls, 30% gyroid, 6 mm brim. About 21 h and 218 g of PETG; needs about 195 x 145 mm of bed.
+
+**Will it fit my winch?** Base of the original cover is about 173 x 129 mm (6 13/16 x 5 1/16 in), about 75 mm (2 15/16 in) tall. Two screws on each end, 83 mm (3 1/4 in) apart: 25 mm (1 in) and 108 mm (4 1/4 in) from the front edge, 12 mm (1/2 in) up from the bottom. If you have a different winch, print the fit test first.
+
+**[Download the files (ZIP, 0.9 MB)](/printables/winch-cover-barricade-9500-v1.zip)**: STL + STEP for both covers, the fit test, the socket flanges, and the PDF guide.
+
+Free for personal use. Not affiliated with or endorsed by Barricade or ExtremeTerrain.
+
+**Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
