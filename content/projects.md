@@ -3,6 +3,7 @@ title: "Projects"
 date: 2026-12-16
 lastmod: 2026-12-16
 draft: false
+description: "Technical projects by Wayne McKnight, including an open-source network infrastructure vulnerability scanner."
 ---
 
 ## Technical Projects

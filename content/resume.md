@@ -3,6 +3,7 @@ title: "Resume"
 date: 2026-12-16
 lastmod: 2026-12-16
 draft: false
+description: "Resume of Wayne McKnight, senior systems and infrastructure engineer in Brenham, TX: networking, virtualization, security, and K-12 and county government IT."
 ---
 
 # Wayne McKnight

@@ -3,6 +3,7 @@ title: "3D Printables"
 date: 2026-12-27
 lastmod: 2026-12-27
 draft: false
+description: "Free 3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover and a Jeep Wrangler JK automatic shifter knob. STL and STEP downloads."
 ---
 
 Free 3D-printable parts I've designed for my own gear. Download, print, and use them. If one saves you a trip to the parts store, a tip is appreciated but never required.

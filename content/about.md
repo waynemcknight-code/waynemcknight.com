@@ -3,6 +3,7 @@ title: "About"
 date: 2026-12-16
 lastmod: 2026-12-16
 draft: false
+description: "About Wayne McKnight: U.S. Navy veteran and senior systems and infrastructure engineer in Brenham, Texas, with 30+ years in IT."
 ---
 
 I'm Wayne McKnight — senior systems and infrastructure engineer, U.S. Navy veteran, and IT professional based in Brenham, Texas.
