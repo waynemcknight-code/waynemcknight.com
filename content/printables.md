@@ -1,9 +1,9 @@
 ---
 title: "3D Printables"
 date: 2026-12-27
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 draft: false
-description: "Free 3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover and a Jeep Wrangler JK automatic shifter knob. STL and STEP downloads."
+description: "Free 3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover, a Jeep Wrangler JK automatic shifter knob, and an Elite Dangerous Caspian Explorer display stand. STL and STEP downloads."
 ---
 
 Free 3D-printable parts I've designed for my own gear. Download, print, and use them. If one saves you a trip to the parts store, a tip is appreciated but never required.
@@ -66,5 +66,25 @@ I put my Jeep's name, "BOOMER," on mine, traced from the lettering on its hood. 
 **[Download the files (ZIP, 0.6 MB)](/printables/jk-shifter-knob-v1.zip)**: knob body, collar, domed top, flat blank medallion, and the BOOMER example.
 
 Free for personal use. Not affiliated with or endorsed by Jeep or Stellantis.
+
+**Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
+
+---
+
+### Caspian Explorer Display Stand (Elite Dangerous)
+
+![Render of the display stand with "Voyager 1" engraved on the base](/printables/caspian-stand-render.png)
+
+A desk stand for a printed Caspian Explorer. My Caspian is "Voyager 1," so mine has that engraved on the front of the base. A blank version is included for your own ship's name.
+
+- 100 mm base, 12 mm post, 86.5 mm tall overall
+- 8 mm peg that drops into a socket in the ship's belly, so the ship can turn on the stand
+- No supports. About 6.5 h and 40 g of PLA at 0.12 mm layers with 40% infill, which gives the base some weight
+
+**The ship isn't included.** I printed mr beeps' free [Caspian Explorer Elite Dangerous Solid](https://www.printables.com/model/1580393) on Printables, scaled to about 210 mm long. Give it a socket for the peg: 8.4 mm across and 12 mm deep at the ship's balance point. The easiest way is a negative cylinder in your slicer with a pointed top, so the slicer doesn't fill it with support. You can also drill it with a 21/64 in bit after printing.
+
+**[Download the stand (ZIP, 0.2 MB)](/printables/caspian-display-stand-v1.zip)**: blank stand, my Voyager 1 example, and a README.
+
+Free for personal use. Elite Dangerous and the Caspian Explorer are trademarks of Frontier Developments. Not affiliated with or endorsed by Frontier.
 
 **Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
