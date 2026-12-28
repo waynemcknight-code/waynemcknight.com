@@ -46,8 +46,12 @@ The stock knob on the JK automatic shifter holds on with a plastic 4-finger coll
 - One-piece body with a built-in 4-finger collet and a rounded snap lip that seats in the rod's groove
 - Double-D socket at the top (5.0 mm across the flats, 8.4 mm across the rounds), so the knob can't spin
 - Separate beauty collar that hides the collet and tapers down onto the shaft
-- 40 x 3 mm recess on top for a glue-in medallion; a plain blank is included
+- 40 x 3 mm recess on top for a glue-in medallion: a low domed top (what I run, comfortable in the palm) or a flat blank to personalize
 - Optional M4 self-tapping set screw hole as a backup
+
+![Domed top medallion](/printables/jk-knob-domed-cap.png)
+
+The domed top rises 7 mm and sits flush with the knob's edge. It prints dome-up with no supports in about 55 minutes.
 
 ![BOOMER medallion](/printables/jk-knob-boomer-medallion.png)
 
@@ -59,7 +63,7 @@ I put my Jeep's name, "BOOMER," on mine, traced from the lettering on its hood. 
 
 **Status:** v1 fit-verified on my 2013 JK (12/28/2026): snaps into the rod groove, sits at the right height, no spin. Super snug fit.
 
-**[Download the files (ZIP, 0.2 MB)](/printables/jk-shifter-knob-v1.zip)**: knob body, collar, blank medallion, and the BOOMER example.
+**[Download the files (ZIP, 0.6 MB)](/printables/jk-shifter-knob-v1.zip)**: knob body, collar, domed top, flat blank medallion, and the BOOMER example.
 
 Free for personal use. Not affiliated with or endorsed by Jeep or Stellantis.
 
