@@ -3,7 +3,7 @@ title: "3D Printables"
 date: 2026-12-27
 lastmod: 2026-12-28
 draft: false
-description: "Free 3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover, a Jeep Wrangler JK automatic shifter knob, and an Elite Dangerous Caspian Explorer display stand. STL and STEP downloads."
+description: "Free 3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover, a Jeep Wrangler JK automatic shifter knob, and an Elite Dangerous Caspian Explorer with a display stand. STL and STEP downloads."
 ---
 
 Free 3D-printable parts I've designed for my own gear. Download, print, and use them. If one saves you a trip to the parts store, a tip is appreciated but never required.
@@ -71,20 +71,23 @@ Free for personal use. Not affiliated with or endorsed by Jeep or Stellantis.
 
 ---
 
-### Caspian Explorer Display Stand (Elite Dangerous)
+### Caspian Explorer + Display Stand (Elite Dangerous)
+
+![Render of the Caspian Explorer on its display stand](/printables/caspian-assembled-render.png)
+
+My Caspian in Elite Dangerous is "Voyager 1," so I printed one for the desk and designed a stand for it. The ship is mr beeps' solid model, scaled to about 210 mm long, flipped belly-down for printing, with a socket at its balance point so it sits level on the stand.
 
 ![Render of the display stand with "Voyager 1" engraved on the base](/printables/caspian-stand-render.png)
 
-A desk stand for a printed Caspian Explorer. My Caspian is "Voyager 1," so mine has that engraved on the front of the base. A blank version is included for your own ship's name.
+- **Stand:** 100 mm base, 12 mm post, 86.5 mm tall overall. An 8 mm peg drops into the ship's socket, so the ship can turn on the stand. Comes blank or with my "Voyager 1" engraving.
+- **Ship:** 8.4 x 12 mm socket with a pointed top, so the slicer doesn't fill it with support.
 
-- 100 mm base, 12 mm post, 86.5 mm tall overall
-- 8 mm peg that drops into a socket in the ship's belly, so the ship can turn on the stand
-- No supports. About 6.5 h and 40 g of PLA at 0.12 mm layers with 40% infill, which gives the base some weight
+**Print the stand in PLA:** 0.12 mm layers, 40% infill (which gives the base some weight), ironing, no supports. About 6.5 h and 40 g.
 
-**The ship isn't included.** I printed mr beeps' free [Caspian Explorer Elite Dangerous Solid](https://www.printables.com/model/1580393) on Printables, scaled to about 210 mm long. Give it a socket for the peg: 8.4 mm across and 12 mm deep at the ship's balance point. The easiest way is a negative cylinder in your slicer with a pointed top, so the slicer doesn't fill it with support. You can also drill it with a 21/64 in bit after printing.
+**Print the ship in PLA:** 0.12 mm layers with normal (snug) supports. On this model, organic tree supports dropped branches under the belly. It fills nearly a 220 x 220 bed and takes about 2.5 to 3 days and 260 g.
 
-**[Download the stand (ZIP, 0.2 MB)](/printables/caspian-display-stand-v1.zip)**: blank stand, my Voyager 1 example, and a README.
+**[Download the ship and stand (ZIP, 9 MB)](/printables/caspian-explorer-and-stand-v1.zip)**: the ship with its socket, the blank stand, my Voyager 1 stand, and a README.
 
-Free for personal use. Elite Dangerous and the Caspian Explorer are trademarks of Frontier Developments. Not affiliated with or endorsed by Frontier.
+**Credits:** ship geometry from [Caspian Explorer Elite Dangerous Solid](https://www.printables.com/model/1580393) by mr beeps, a remix of Pizza42's model, CC BY-SA. My changes to the ship are shared under the same license. The stand is my own design.
 
-**Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
+Free and non-commercial; please don't sell prints or files. Elite Dangerous and the Caspian Explorer are trademarks of Frontier Developments plc. This fan project uses Elite Dangerous assets for non-commercial purposes. Not affiliated with or endorsed by Frontier.
