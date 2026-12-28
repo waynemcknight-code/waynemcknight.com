@@ -57,7 +57,7 @@ I put my Jeep's name, "BOOMER," on mine, traced from the lettering on its hood. 
 
 **Install:** pull the old knob straight up. Test-fit the new one first (it should snap into the groove and not spin), then glue the collar onto the lower cone with CA or epoxy, keeping glue off the fingers. Glue the medallion in last, lined up how you like.
 
-**Status:** v1, first print being fit-tested on my Jeep. I'll post an update here if anything changes.
+**Status:** v1 fit-verified on my 2013 JK (12/28/2026): snaps into the rod groove, sits at the right height, no spin. Super snug fit.
 
 **[Download the files (ZIP, 0.2 MB)](/printables/jk-shifter-knob-v1.zip)**: knob body, collar, blank medallion, and the BOOMER example.
 
