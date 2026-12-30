@@ -15,4 +15,4 @@
   {{ end -}}
 {{ end -}}
 {{- $dl := and (not $isRemote) (findRE `\.(zip|stl|3mf|step|stp)$` (lower .Destination)) -}}
-<!-- prettier-ignore --><a href="{{ $link | safeURL }}"{{ if $dl }} data-goatcounter-click="download/{{ path.Base .Destination }}" data-goatcounter-title="Download: {{ path.Base .Destination }}"{{ end }}{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isRemote }} target="_blank" rel="noreferrer"{{ end }}>{{- .Text | safeHTML -}}</a>
+<!-- prettier-ignore --><a href="{{ $link | safeURL }}"{{ if $dl }} data-download{{ end }}{{ with .Title }} title="{{ . }}"{{ end }}{{ if $isRemote }} target="_blank" rel="noreferrer"{{ end }}>{{- .Text | safeHTML -}}</a>
