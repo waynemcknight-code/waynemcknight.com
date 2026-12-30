@@ -23,6 +23,7 @@ jobs:
         run: |
           start="${{ inputs.day }}"; [ -n "$start" ] || start=$(TZ=America/Chicago date -d yesterday +%F); end=$start
           stats=$(curl -sf -H "Authorization: Bearer $STATS_KEY" "https://wm-counter.waynemcknight.workers.dev/stats?start=$start&end=$end")
+          ae=$(curl -sf -H "Authorization: Bearer $STATS_KEY" "https://wm-counter.waynemcknight.workers.dev/stats?site=aiether&start=$start&end=$end")
           pr=$(curl -sf https://api.printables.com/graphql/ -H 'Content-Type: application/json' \
             -d '{"query":"{ a: print(id:\"1973766\"){ name displayCount likesCount } b: print(id:\"1984934\"){ name displayCount likesCount } }"}')
           {
@@ -38,6 +39,16 @@ jobs:
             echo
             echo "**Where visitors are from:**"
             echo "$stats" | jq -r '.rows[] | select(.kind=="place") | "- \(.n) Ã— \(.path)"'
+            echo
+            echo "## aiether.info, $start"
+            echo
+            echo "**Top page:** $(echo "$ae" | jq -r '[.rows[] | select(.kind=="view")] | max_by(.n) // empty | "\(.path) (\(.n) views)"' | grep . || echo "none yet")"
+            echo
+            echo "**Page views:** $(echo "$ae" | jq '[.rows[] | select(.kind=="view") | .n] | add // 0')"
+            echo "$ae" | jq -r '.rows[] | select(.kind=="view") | "- \(.n) × \(.path)"'
+            echo
+            echo "**Where visitors are from:**"
+            echo "$ae" | jq -r '.rows[] | select(.kind=="place") | "- \(.n) × \(.path)"'
             echo
             echo "## Printables.com (all-time totals)"
             echo "$pr" | jq -r '.data[] | "- \(.name): \(.displayCount) views, \(.likesCount) likes"'
