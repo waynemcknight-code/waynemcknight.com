@@ -1,7 +1,7 @@
 <script>
 (function () {
   if (location.hostname !== 'waynemcknight.com' || !navigator.sendBeacon) return;
-  var u = 'https://wm-counter.waynemcknight.workers.dev/hit';
+  var u = 'https://wm-counter.nz504dm4m1.workers.dev/hit';
   navigator.sendBeacon(u + '?p=' + encodeURIComponent(location.pathname));
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-download]');
