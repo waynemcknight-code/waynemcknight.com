@@ -36,6 +36,9 @@ jobs:
             echo "**Page views:** $(echo "$stats" | jq '[.rows[] | select(.kind=="view") | .n] | add // 0')"
             echo "$stats" | jq -r '.rows[] | select(.kind=="view") | "- \(.n) × \(.path)"'
             echo
+            echo "**Where visitors are from:**"
+            echo "$stats" | jq -r '.rows[] | select(.kind=="place") | "- \(.n) × \(.path)"'
+            echo
             echo "## Printables.com (all-time totals)"
             echo "$pr" | jq -r '.data[] | "- \(.name): \(.displayCount) views, \(.likesCount) likes"'
           } > report.md
