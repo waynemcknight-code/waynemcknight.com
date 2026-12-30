@@ -1,0 +1,36 @@
+name: Weekly site stats
+
+on:
+  schedule:
+    - cron: "7 13 * * 1"   # Mondays ~7 AM Central
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build and post report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATS_KEY: ${{ secrets.WM_COUNTER_KEY }}
+        run: |
+          start=$(TZ=America/Chicago date -d '7 days ago' +%F); end=$(TZ=America/Chicago date -d 'yesterday' +%F)
+          stats=$(curl -sf -H "Authorization: Bearer $STATS_KEY" "https://wm-counter.waynemcknight.workers.dev/stats?start=$start&end=$end")
+          pr=$(curl -sf https://api.printables.com/graphql/ -H 'Content-Type: application/json' \
+            -d '{"query":"{ a: print(id:\"1973766\"){ name displayCount likesCount } b: print(id:\"1984934\"){ name displayCount likesCount } }"}')
+          {
+            echo "## waynemcknight.com, $start to $end"
+            echo
+            echo "**Downloads:** $(echo "$stats" | jq '[.rows[] | select(.kind=="download") | .n] | add // 0')"
+            echo "$stats" | jq -r '.rows[] | select(.kind=="download") | "- \(.n) × \(.path)"'
+            echo
+            echo "**Page views:** $(echo "$stats" | jq '[.rows[] | select(.kind=="view") | .n] | add // 0')"
+            echo "$stats" | jq -r '.rows[] | select(.kind=="view") | "- \(.n) × \(.path)"'
+            echo
+            echo "## Printables.com (all-time totals)"
+            echo "$pr" | jq -r '.data[] | "- \(.name): \(.displayCount) views, \(.likesCount) likes"'
+          } > report.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Site stats: $start to $end" --body-file report.md

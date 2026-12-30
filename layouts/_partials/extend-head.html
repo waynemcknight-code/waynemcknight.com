@@ -1,2 +1,13 @@
 <script data-goatcounter="https://waynemcknight.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  if (location.hostname !== 'waynemcknight.com' || !navigator.sendBeacon) return;
+  var u = 'https://wm-counter.waynemcknight.workers.dev/hit';
+  navigator.sendBeacon(u + '?p=' + encodeURIComponent(location.pathname));
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-goatcounter-click^="download/"]');
+    if (a) navigator.sendBeacon(u + '?t=download&p=' + encodeURIComponent(new URL(a.href).pathname));
+  });
+})();
+</script>
