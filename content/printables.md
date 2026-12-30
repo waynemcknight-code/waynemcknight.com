@@ -1,12 +1,12 @@
 ---
 title: "3D Printables"
 date: 2026-12-27
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 draft: false
-description: "Free 3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover, a Jeep Wrangler JK automatic shifter knob, and an Elite Dangerous Caspian Explorer with a display stand. STL and STEP downloads."
+description: "3D-printable parts by Wayne McKnight: a Barricade 9500 lb winch control box cover and a Jeep Wrangler JK automatic shifter knob on Printables, plus a free Elite Dangerous Caspian Explorer with a display stand."
 ---
 
-Free 3D-printable parts I've designed for my own gear. Download, print, and use them. If one saves you a trip to the parts store, a tip is appreciated but never required.
+Parts I've designed for my own gear. The vehicle parts are sold on [Printables](https://www.printables.com/@WayneMcKnigh_5902133/store) for $6 each; the Caspian Explorer is a free download. If one saves you a trip to the parts store, a tip is appreciated but never required.
 
 **Tip jar:** [Cash App $txpcgod](https://cash.app/$txpcgod)
 
@@ -29,11 +29,9 @@ The plastic cover on my Barricade 9500 lb winch's control box cracked, and a rep
 
 **Will it fit my winch?** Base of the original cover is about 173 x 129 mm (6 13/16 x 5 1/16 in), about 75 mm (2 15/16 in) tall. Two screws on each end, 83 mm (3 1/4 in) apart: 25 mm (1 in) and 108 mm (4 1/4 in) from the front edge, 12 mm (1/2 in) up from the bottom. If you have a different winch, print the fit test first.
 
-**[Download the files (ZIP, 0.9 MB)](/printables/winch-cover-barricade-9500-v1.zip)**: STL + STEP for both covers, the fit test, the socket flanges, and the PDF guide.
+**[Get it on Printables ($6)](https://www.printables.com/model/1973766)**: STL + STEP for both covers, the fit test, the socket flanges, and the PDF guide.
 
-Free for personal use. Not affiliated with or endorsed by Barricade or ExtremeTerrain.
-
-**Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
+Not affiliated with or endorsed by Barricade or ExtremeTerrain.
 
 ---
 
@@ -63,11 +61,9 @@ I put my Jeep's name, "BOOMER," on mine, traced from the lettering on its hood. 
 
 **Status:** v1 fit-verified on my 2013 JK (12/28/2026): snaps into the rod groove, sits at the right height, no spin. Super snug fit.
 
-**[Download the files (ZIP, 0.6 MB)](/printables/jk-shifter-knob-v1.zip)**: knob body, collar, domed top, flat blank medallion, and the BOOMER example.
+**[Get it on Printables ($6)](https://www.printables.com/model/1984934)**: knob body, collar, domed top, flat blank medallion, and the BOOMER example.
 
-Free for personal use. Not affiliated with or endorsed by Jeep or Stellantis.
-
-**Found it useful?** [Tip on Cash App: $txpcgod](https://cash.app/$txpcgod)
+Not affiliated with or endorsed by Jeep or Stellantis.
 
 ---
 
