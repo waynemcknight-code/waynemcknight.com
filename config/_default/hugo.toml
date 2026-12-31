@@ -1,6 +1,6 @@
 baseURL = 'https://waynemcknight.com/'
 languageCode = 'en'
-title = 'WM'
+title = 'Wayne McKnight'
 theme = 'congo'
 defaultContentLanguage = 'en'
 enableRobotsTXT = true
